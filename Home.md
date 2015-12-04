@@ -1,0 +1,1 @@
+this repo based on [VolleyPlus](https://github.com/DWorkS/VolleyPlus), but I'm trying to use volley from [Google Volley](https://android.googlesource.com/platform/frameworks/volley) as sub-module, and extend only required feature by VolleyPlus. please do not use this repo for production. this repo still testing.
